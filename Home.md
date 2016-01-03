@@ -2,7 +2,7 @@ Welcome to the Organization-planning wiki!
 
 ###Flow chart planiranja:
 
-_**1. [Brain dump](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Vse zamisli, ideje, zelje, ... se najprej definirajo tu.**_
+1. _**[Brain dump](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Vse zamisli, ideje, zelje, ... se najprej definirajo tu.**_
 2. [Orodja](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Iskanje toolsov ki ustrezajo specifikacijam brain dumpa.
 3. [Forum (1.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Predstavitev toolsov clanom.
 4. [Forum (2.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Usklajevanje clanov kateri izberejo ustrezne toolse katere se ne menja vec.
