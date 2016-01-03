@@ -4,11 +4,11 @@ Welcome to the Organization-planning wiki!
 
 1. [Brain dump](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Vse zamisli, ideje, zelje, ... se najprej definirajo tu.
 2. [Orodja](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Iskanje toolsov ki ustrezajo specifikacijam brain dumpa.
-3. [Forum](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Predstavitev toolsov clanom.
-4. [Forum](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Usklajevanje clanov kateri izberejo ustrezne toolse katere se ne menja vec.
+3. [Forum (1.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Predstavitev toolsov clanom.
+4. [Forum (1.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Usklajevanje clanov kateri izberejo ustrezne toolse katere se ne menja vec.
 5. [Arhitektura](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Povezovanje toolov z nivoji organizacije.
 6. [Testiranje](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Testiranje sistema organizacije.
-7. [Forum](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Predstavitel delovanja sistema clanom organizacije.
-8. [Forum](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Usklajevanje delovanja z vsemi clani organizacije.
+7. [Forum (2.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Predstavitel delovanja sistema clanom organizacije.
+8. [Forum (3.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Usklajevanje delovanja z vsemi clani organizacije.
 9. [Demo](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Demo izvedba manjsega projekta.
 10. [Produkcija](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Full scale projekt.
