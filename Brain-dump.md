@@ -23,11 +23,13 @@ zmeraj lahko pogleda zgodovina in zavrti na posamezen commit nazaj na prejsno ve
   * Knjige
   * Fonti
   * Slovarje
-  * Orodja (za automatizacijo dela, etc...)
+  * Statistiko (procesov organizacije, etc...)
+  * Orodja (za automatizacijo dela etc...)
   * Clane (admine, clane, zunaje clane, etc...)
   * Standarde (delovanja, dela, hierarhije, etc...)
-  * Zemljevid hierarhije
-  * Spletno stran (vseh informacij)
+  * Zemljevid hierarhije (sistem lektorjev, prevajalcev, etc...)
+  * Spletno stran (vseh informacij, izobrazevanja, obstojeci prevodi, baza znanja, etc...)
+  * Integracije (vanipedija, wiki, etc...)
 
 ####Repozitori
 
@@ -84,6 +86,12 @@ fokusirati da bo vse v tem delu optimatizirano. Vsaka veja skrbi za svoje pod ve
   * Urejevalniki
   * Komunikacija
   * Nadzornik zunanjih clanov
+
+5. Povezave:
+  * Wiki: CAT
+  * Wiki: Translation memory
+  * Heartsome
+  * CAT Bundle R7
  
 ####Zunanje delovno okolje
 
