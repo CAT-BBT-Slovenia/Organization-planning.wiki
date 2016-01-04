@@ -30,7 +30,7 @@ zmeraj lahko pogleda zgodovina in zavrti na posamezen commit nazaj na prejsno ve
   * Zemljevid hierarhije (sistem lektorjev, prevajalcev, etc...)
   * Spletno stran (vseh informacij, izobrazevanja, obstojeci prevodi, baza znanja, etc...)
   * Integracije (vanipedija, wiki, etc...)
-## skdljfaskdlfj
+
 ####Repozitori
 
 1. Vodilo: <b>Korenine</b> = Daje vse potrebno drevesu za normalno rast in skrbi za stabilnost.
