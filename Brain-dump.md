@@ -24,7 +24,7 @@ zmeraj lahko pogleda zgodovina in zavrti na posamezen commit nazaj na prejsno ve
   * Fonti
   * Slovarje
   * Statistiko (procesov organizacije, etc...)
-  * Orodja (za automatizacijo dela etc...)
+  * Orodja (za automatizacijo dela, asanas etc...)
   * Clane (admine, clane, zunaje clane, etc...)
   * Standarde (delovanja, dela, hierarhije, etc...)
   * Zemljevid hierarhije (sistem lektorjev, prevajalcev, etc...)
