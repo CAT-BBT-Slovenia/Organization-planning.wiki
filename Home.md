@@ -18,5 +18,6 @@ Welcome to the Organization-planning wiki!
 1. Prenesi in instaliraj [Github-desktop app](https://desktop.github.com/).
 2. Poglej tutorial in sledi navodilom. [Tutorial Github-desktop](https://www.youtube.com/watch?v=XdhuWDdu-rk)
 3. Kloniraj repozitori.
-3. Naredi spremembe na repozitoriju.
-4. Naredi pull request na repozitoriju.
+4. Naredi spremembe na repozitoriju.
+5. Naredi pull request na repozitoriju.
+6. Ce ne znas narediti nicesar od tega, :( naredi [novi issue](https://github.com/CAT-BBT-Slovenia/Organization-planning/issues) kjer poves svoj problem...
