@@ -79,8 +79,8 @@ fokusirati da bo vse v tem delu optimatizirano. Vsaka veja skrbi za svoje pod ve
   * Komunikacija (kaj je slabo, dobro, kaj je treba izboljsati)
   * Ucenje elementov v zunanjnem okolju.
   
-4. Orodja:
-  * Slovarji
+4. [Orodja](https://github.com/CAT-BBT-Slovenia/Organization-planning/tree/master/tools):
+  * [Slovarji](https://github.com/CAT-BBT-Slovenia/Organization-planning/tree/master/data)
   * Prevajalniki
   * Github
   * Urejevalniki
