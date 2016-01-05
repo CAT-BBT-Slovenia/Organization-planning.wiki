@@ -12,3 +12,11 @@ Welcome to the Organization-planning wiki!
 8. [Forum (4.korak)](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Usklajevanje delovanja z vsemi clani organizacije.
 9. [Demo](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Demo izvedba manjsega projekta.
 10. [Produkcija](https://github.com/CAT-BBT-Slovenia/Organization-planning/wiki): Full scale projekt.
+
+###Navodila za editiranje:
+
+1. Prenesi in instaliraj [Github-desktop app](https://desktop.github.com/).
+2. Poglej tutorial in sledi navodilom. [Tutorial Github-desktop](https://www.youtube.com/watch?v=XdhuWDdu-rk)
+3. Kloniraj repozitori.
+3. Naredi spremembe na repozitoriju.
+4. Naredi pull request na repozitoriju.
