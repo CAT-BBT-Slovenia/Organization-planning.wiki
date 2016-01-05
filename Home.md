@@ -15,6 +15,7 @@ Welcome to the Organization-planning wiki!
 
 ###Navodila za editiranje:
 
+0. Naredi si [Github profil](https://github.com).
 1. Prenesi in instaliraj [Github-desktop app](https://desktop.github.com/).
 2. Poglej tutorial in sledi navodilom. [Tutorial Github-desktop](https://www.youtube.com/watch?v=XdhuWDdu-rk)
 3. Kloniraj repozitori.
